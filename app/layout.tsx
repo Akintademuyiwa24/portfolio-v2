@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-// TODO: set NEXT_PUBLIC_SITE_URL in your deployment environment.
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com";
+// Canonical domain. The apex redirects here, so use www everywhere.
+const siteUrl = "https://www.akintadeolumuyiwa.dev";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -28,6 +28,9 @@ export const metadata: Metadata = {
   },
   description:
     "Portfolio of Olumuyiwa Akintade, a frontend engineer building optimized digital experiences for the web.",
+  alternates: {
+    canonical: siteUrl,
+  },
   keywords: [
     "Olumuyiwa Akintade",
     "frontend engineer",

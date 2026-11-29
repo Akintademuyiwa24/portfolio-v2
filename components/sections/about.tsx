@@ -6,7 +6,9 @@ export function About() {
     <section id="about" className="scroll-mt-24 border-b border-white/5">
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
         <div data-reveal className="flex items-center gap-3">
-          <span className="font-mono text-sm text-accent sm:text-base">01.</span>
+          <span className="text-xs font-semibold uppercase tracking-[0.24em] text-accent">
+            01 / About
+          </span>
           <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-4xl">
             A bit about me.
           </h2>

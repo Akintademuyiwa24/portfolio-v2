@@ -27,7 +27,7 @@ export const site = {
   role: "Frontend Engineer",
   location: "Lagos, Nigeria",
   email: "olumuyiwaakintade@gmail.com",
-  url: "olumuyiwaakintade@gmail.com",
+  url: "https://www.akintadeolumuyiwa.dev",
   availability: "Available for new opportunities",
   hero: {
     lineOne: "I build optimized,",

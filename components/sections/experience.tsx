@@ -33,7 +33,9 @@ export function Experience() {
     <section id="experience" className="scroll-mt-24 border-b border-white/5">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
         <div data-reveal className="flex items-center gap-3">
-          <span className="font-mono text-sm text-accent sm:text-base">03.</span>
+          <span className="text-xs font-semibold uppercase tracking-[0.24em] text-accent">
+            03 / Experience
+          </span>
           <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-4xl">
             Where I&apos;ve Worked
           </h2>

@@ -17,9 +17,9 @@ Other commands: `npm run build`, `npm start`, `npm run lint`.
 
 ## Making it yours
 
-All site copy, projects, experience, skills, and links live in [`lib/content.ts`](lib/content.ts). The content was brought over from the v1 site at `~/Olumuyiwa/my-website`; the profile photo is in `public/profile.jpg`. Search for `TODO` there and in `app/layout.tsx` to replace the remaining placeholders (email and deployment URL).
+All site copy, projects, experience, skills, and links live in [`lib/content.ts`](lib/content.ts). The content was brought over from the v1 site at `~/Olumuyiwa/my-website`; the profile photo is in `public/profile.jpg`.
 
-Set `NEXT_PUBLIC_SITE_URL` in your deployment environment so metadata uses the real domain. The old OG image at `~/Olumuyiwa/my-website/my-website/public/og-image.png` was not copied — add an `app/opengraph-image.png` when you have a final one.
+The canonical domain is set in `app/layout.tsx`. Social preview images live in `app/opengraph-image.png` and `app/twitter-image.png` (with matching `.alt.txt` files).
 
 ## Adding the blog later
 
